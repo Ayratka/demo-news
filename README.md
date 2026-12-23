@@ -41,9 +41,3 @@ Key decisions:
 
    Not unit-tested by design: Compose screens (UI tests), DTOs (Moshi codegen),
    Hilt modules (generated code).
-
-## Screenshots
-
-| Categories | News list | Details                                      |
-|---|---|----------------------------------------------|
-| ![categories](docs/screenshots/categories.png) | ![list](docs/screenshots/newslist.png) | ![details](docs/screenshots/newsdetails.png) |
